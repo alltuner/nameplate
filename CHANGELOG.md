@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.8](https://github.com/alltuner/nameplate/compare/v0.1.7...v0.1.8) (2026-12-29)
+
+
+### Documentation Updates
+
+* link the sponsor page by its trailing-slash URL ([#44](https://github.com/alltuner/nameplate/issues/44)) ([ae26273](https://github.com/alltuner/nameplate/commit/ae26273270f6aeea4a56bb3e546368ede90df57e))
+* mark nameplate as archived ([#46](https://github.com/alltuner/nameplate/issues/46)) ([fe608bc](https://github.com/alltuner/nameplate/commit/fe608bcd680bc0ae3365257a2494172f6ea50108))
+
 ## [0.1.7](https://github.com/alltuner/nameplate/compare/v0.1.6...v0.1.7) (2026-05-04)
 
 
