@@ -16,6 +16,9 @@
   <img src="https://img.shields.io/github/stars/alltuner/nameplate?color=5B2333" alt="Stars">
 </p>
 
+> **Archived.** Nameplate is archived and gets no more updates or fixes of any kind.
+> The published images stay available on ghcr.io.
+
 ---
 
 ## Get Started
